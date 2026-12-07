@@ -89,6 +89,13 @@ JAVA ENTERPRICE/
 
 ## Menjalankan Cepat
 
+### Clone dari GitHub
+
+```bat
+git clone https://github.com/Dhen-Bagus/java-enterprice.git
+cd java-enterprice
+```
+
 1. Pastikan **MySQL 8.0** berjalan di `127.0.0.1:3307` dengan user `root` / `142323` dan database `perpustakaan_kampus` (sudah tersedia).
 2. Build:
    ```bat
@@ -159,6 +166,10 @@ db.password=142323
 ```
 
 Dapat ditimpa environment variable: `PUSTAKA_DB_URL`, `PUSTAKA_DB_USER`, `PUSTAKA_DB_PASSWORD`.
+
+> Kredensial di `db.properties` adalah konfigurasi **lingkungan lokal** untuk
+> tugas ini. Untuk penggunaan publik, kosongkan password di file tersebut dan
+> gunakan environment variable agar tidak tersimpan di repository.
 
 Password admin awal dapat ditentukan lewat `PUSTAKA_ADMIN_PASSWORD` (opsional).
 
