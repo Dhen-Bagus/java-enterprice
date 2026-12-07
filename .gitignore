@@ -1,0 +1,20 @@
+# Build output
+target/
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Log & runtime
+logs/
+*.log
+ADMIN_INITIAL_PASSWORD.txt
+
+# OS
+Thumbs.db
+.DS_Store
